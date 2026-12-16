@@ -1,8 +1,6 @@
-# Experimental-Build-VP64-5.5.1-
-Codex work with Astra/Sol models(No Gameplay alterations tested so far)
-# VP64 Performance Beta for Vox Populi 5.5.1
+# VP64 Multithreaded AI for Vox Populi 5.5.1
 
-This is an unofficial performance build based on **Vox Populi 5.5.1 and VP64 0.1b8h2**. It supports up to 43 major civilizations and includes the EUI compatibility files and Squads for VP v1. The main goal is to shorten AI turns, especially on large maps, while preserving the existing AI and game rules.
+VP64 Multithreaded AI is an unofficial beta based on **Vox Populi 5.5.1 and VP64 0.1b8h2**. It supports up to 43 major civilizations and includes the EUI compatibility files and Squads for VP v1. The main goal is to shorten AI turns, especially on large maps, while preserving the existing AI and game rules.
 
 ## What changes from regular VP64
 
@@ -16,7 +14,7 @@ This is an unofficial performance build based on **Vox Populi 5.5.1 and VP64 0.1
 The source files are for code review and development. To play, use the matching compiled Windows ZIP.
 
 1. Close Civ V. Use an existing Steam installation of VP 5.5.1 with VP64 0.1b8h2. Keep its `UI_bc1` and `VPUI` folders in place.
-2. If you already have a VP DLC modpack installed, move it out of `Assets/DLC`. Extract `VP64-BetaH2-551-Squads.zip` into Civ V's **`Assets`** folder. The ZIP places `VP_MODPACK` in `Assets/DLC` and the two Lua map scripts in `Assets/Maps`.
+2. If you already have a VP DLC modpack installed, move it out of `Assets/DLC`. Extract `VP64-Multithreaded-AI-676ffbfeb-Squads.zip` into Civ V's **`Assets`** folder. The ZIP places `VP_MODPACK` in `Assets/DLC` and the two Lua map scripts in `Assets/Maps`.
 3. To enable background post-turn autosaves, save buffer reuse, and shorter tactical waits, copy [`O.M. Experimental.ini`](compiled/O.M.%20Experimental.ini) next to `VP64Options.ini` in `Documents/My Games/Sid Meier's Civilization 5`. You can keep your own `VP64Options.ini`. The optional file keeps your existing autosave frequency.
 4. Start Civ V from Steam using **DirectX 11**, then start a new game through **Single Player → Set Up Game**. The pack loads as DLC, so there is nothing to enable in the Mods menu.
 
