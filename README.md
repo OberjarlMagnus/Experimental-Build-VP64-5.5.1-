@@ -23,6 +23,7 @@ The matching archive and its [SHA-256 checksums](compiled/SHA256SUMS.txt) are ke
 ## Known issues
 
 - AI Autoplay: To open it, choose **Additional Information → AI Autoplay** during your turn. You can enter 1–999 turns. Autoplay needs a free major civilization slot, so leave at least one of the 43 slots available.
+- AI Autoplay: You will switch to a player that wins the game 
 - Communitu and Continental Drift are bundled under `Assets/Maps`. Their appearance under **Advanced Setup → Map Type** 
 - Multiplayer, hotseat, and saves created with other mod setups remain unverified.
 
